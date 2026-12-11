@@ -142,7 +142,7 @@
       <div id='upLog' class='font-mono text-[10px] text-amber-300'></div>`);
     $('upFile').onchange = () => {
       const f = $('upFile').files?.[0];
-      if (f && !$('upPath').value.trim()) $('upPath').value = f.name;
+      if (f) { const is3d = /\.(spz|glb|gltf|ply|splat|ksplat|sog|rad)$/i.test(f.name); $('upPath').value = is3d ? 'scans/' + f.name.replace(/\s+/g, '_') : f.name; if (f.size > 24 * 1024 * 1024) $('upLog').textContent = '⚠️ File is ' + (f.size / 1048576).toFixed(1) + ' MB. GitHub uploads work best under 25 MB (use Scaniverse .spz for 5-15 MB rooms, or host larger files on Cloudflare R2 and paste the URL in TARDIS Scan Vault).'; }
     };
     $('upRunBtn').onclick = async () => {
       const f = $('upFile').files?.[0];
