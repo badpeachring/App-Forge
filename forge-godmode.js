@@ -136,7 +136,7 @@
     const repo = getRepo();
     if (!repo) return alert('Select a repo first.');
     openModal(`📤 Upload Binary Asset • ${repo}`, `
-      <input id='upFile' type='file' accept='image/*,video/*,.svg,.ico' class='w-full text-xs text-slate-300'>
+      <input id='upFile' type='file' accept='.spz,.glb,.gltf,.ply,.splat,.ksplat,.sog,.rad,.hdr,.mp3,.wav,.ogg,image/*,video/*,.svg,.ico' class='w-full text-xs text-slate-300'>
       <input id='upPath' type='text' placeholder='Target path (e.g. celebrate_v2.mp4)' class='w-full bg-black/70 border border-fuchsia-500/35 rounded-xl px-3 py-2 text-xs text-white outline-none'>
       <button id='upRunBtn' type='button' class='w-full py-2.5 rounded-xl bg-gradient-to-r from-emerald-400 to-sky-400 text-slate-950 font-black text-xs'>⬆️ Push Binary File to GitHub</button>
       <div id='upLog' class='font-mono text-[10px] text-amber-300'></div>`);
