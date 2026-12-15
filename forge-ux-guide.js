@@ -3,13 +3,12 @@
   window.__afUxGuideV2 = true;
 
   const BUTTON_SUBTITLES = {
-    afScanRepoBtn: ['🔍 Scan v2', 'Audit repo for bugs & snippets'],
-    afPatchRunnerBtn: ['⚡ Patch', 'Apply multi-file JSON fixes'],
+    afScanRepoBtn: ['🔍 Scan v3', 'Module-safe repo audit'],
+    afPatchRunnerBtn: ['⚡ Patch', 'Atomic 1-commit JSON fixes'],
     afTimeBtn: ['⏪ Time Machine', 'Undo bad deploys in 1 tap'],
-    afScafBtn: ['🏗️ New App', 'Create repo + GitHub Pages'],
     afUploadBtn: ['📤 Upload Asset', 'Push videos & images to repo'],
     afSandboxBtn: ['👁️ Sandbox', 'Test unsaved editor code'],
-    afPackContextBtn: ['📦 Pack Context for AI', 'Export Skeleton, Full Bundle, or .txt for chat']
+    afPackContextBtn: ['📦 Pack Context for AI', 'Pick specific files or full bundle for chat']
   };
 
   const MODAL_GUIDES = {
