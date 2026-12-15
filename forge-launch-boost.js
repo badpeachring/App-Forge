@@ -315,10 +315,12 @@
       const btn = document.createElement('button');
       btn.id = 'afFastLaunchBtn';
       btn.type = 'button';
-      btn.className = 'col-span-2 flex flex-col items-center justify-center px-2 py-2 leading-tight text-center rounded-xl bg-fuchsia-950/85 border border-fuchsia-400/50 text-fuchsia-200';
-      btn.innerHTML = `<span class='font-black text-xs'>⚡ Fast-Launch New App</span><span class='text-[10px] font-normal opacity-75 mt-0.5'>Public repo + icon.png + sw.js + auto-Pages</span>`;
+      btn.className = 'flex flex-col items-center justify-center px-2 py-2 leading-tight text-center rounded-xl bg-fuchsia-950/85 border border-fuchsia-400/50 text-fuchsia-200';
+      btn.innerHTML = `<span class='font-black text-xs'>⚡ New App</span><span class='text-[10px] font-normal opacity-75 mt-0.5'>Public PWA + icon + Pages</span>`;
       btn.onclick = openFastLaunch;
-      grid.appendChild(btn);
+      const tBtn = $('afTimeBtn');
+      if (tBtn) tBtn.insertAdjacentElement('afterend', btn);
+      else grid.appendChild(btn);
     }
   }
 
