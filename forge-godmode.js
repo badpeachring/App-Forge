@@ -195,7 +195,7 @@
       </div>
       <div class='grid grid-cols-2 gap-1.5'>
         <button id='afTimeBtn' type='button' class='py-2 rounded-xl bg-rose-950/80 border border-rose-500/40 text-rose-200 font-bold text-xs'>⏪ Time Machine</button>
-        <button id='afScafBtn' type='button' class='py-2 rounded-xl bg-fuchsia-950/80 border border-fuchsia-500/40 text-fuchsia-200 font-bold text-xs'>🏗️ New App</button>
+        
         <button id='afUploadBtn' type='button' class='py-2 rounded-xl bg-emerald-950/80 border border-emerald-500/40 text-emerald-200 font-bold text-xs'>📤 Upload Asset</button>
         <button id='afSandboxBtn' type='button' class='py-2 rounded-xl bg-sky-950/80 border border-sky-500/40 text-sky-200 font-bold text-xs'>👁️ Sandbox</button>
       </div>`;
