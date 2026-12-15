@@ -90,7 +90,7 @@
           if (!st.exists || st.deleted) throw new Error('File does not exist.');
           if (typeof op.find !== 'string' || !op.find.length) throw new Error('Missing "find" string.');
           if (!st.content.includes(op.find)) throw new Error('Target snippet not found in live file.');
-          st.content = op.all ? st.content.split(op.find).join(op.replace ?? '') : st.content.replace(op.find, op.replace ?? '');
+          st.content = op.all ? st.content.split(op.find).join(op.replace ?? '') : st.content.replace(op.find, () => (op.replace ?? ''));
           st.modified = true;
           log(`  [OK] ${tag} — matched & staged`);
           passed++;
@@ -105,7 +105,7 @@
           if (typeof op.content !== 'string') throw new Error('Missing "content" string.');
           if (op.before) {
             if (!st.content.includes(op.before)) throw new Error(`Anchor "${op.before}" not found.`);
-            st.content = st.content.replace(op.before, `${op.content}\n${op.before}`);
+            st.content = st.content.replace(op.before, () => `${op.content}\n${op.before}`);
           } else {
             st.content = `${st.content}\n${op.content}`;
           }
