@@ -336,10 +336,7 @@
     async function loadRepoFiles() {
       const repo = $("repoSelect").value;
       if (!repo || !ghUser) return;
-      const link = $("liveSiteLink");
-      link.href = `https://${ghUser.toLowerCase()}.github.io/${repo}/`;
-      link.textContent = `↗ Open Live ${repo}`;
-      link.classList.remove("hidden");
+
       const res = await fetch(`https://api.github.com/repos/${ghUser}/${repo}/contents/`, { headers: getHeaders() });
       const items = await res.json();
       const files = Array.isArray(items) ? items.filter(x => x.type === "file") : [];
