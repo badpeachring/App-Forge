@@ -30,7 +30,7 @@
     if (createBtn && !createBtn.dataset.uxFixed) {
       createBtn.dataset.uxFixed = '1';
       createBtn.classList.add('whitespace-nowrap', 'shrink-0', 'px-3');
-      createBtn.textContent = '+ New';
+      createBtn.textContent = '+ File';
     }
 
     if (!scanBtn && !patchBtn) return;
