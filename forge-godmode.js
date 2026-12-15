@@ -203,7 +203,7 @@
 
     $('afRadarPill').onclick = pollPagesRadar;
     $('afTimeBtn').onclick = openTimeMachine;
-    $('afScafBtn').onclick = openScaffolder;
+    
     $('afUploadBtn').onclick = openAssetUploader;
     $('afSandboxBtn').onclick = openSandbox;
     $('repoSelect')?.addEventListener('change', () => setTimeout(pollPagesRadar, 500));
